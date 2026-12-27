@@ -1,5 +1,5 @@
 ## Physical RTL 3-Stage Decision Tree
-
+> **License:** All rights reserved. Publicly viewable for portfolio/reference only. No copying, cloning, modification, distribution, or AI/ML training is permitted without prior explicit written permission.
 A reusable deterministic FPGA decision-tree inference core for AI Trader and other bounded real-time inference workloads.
 
 Verified contract
